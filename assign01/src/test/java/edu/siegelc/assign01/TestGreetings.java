@@ -1,5 +1,5 @@
-package edu.realemj.assign01;
-// NOTE: CHANGE realemj to YOUR SITNETID!!!
+package edu.siegelc.assign01;
+
 import edu.realemj.testing.*;
 import org.testng.Assert;
 import org.testng.annotations.Test;
