@@ -4,6 +4,7 @@ public class Greetings {
     public static void main(String [] args) {
         // TODO!
         System.out.println("Salutations, Universe!");
+        // Salutations!
     }
 }
 
