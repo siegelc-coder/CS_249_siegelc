@@ -1,4 +1,4 @@
-package edu.realemj.assign03;
+package edu.siegelc.assign03;
 
 import org.testng.Assert;
 import org.testng.annotations.Test;
@@ -229,7 +229,7 @@ public class TestGreetingCard {
     public void test_getLines() {
         GreetingCard[] samples = createSamples();
         for(int i = 0; i < samples.length; i++) {
-            Assert.assertEquals(samples[i].getLines(), allLines[i] + "");
+            Assert.assertEquals(samples[i] .getLines(), allLines[i] + "");
         }
 
         // Verify we aren't just copying the reference
