@@ -1,0 +1,30 @@
+plugins {   
+    id 'application'   
+}
+
+version = '1.0'
+
+repositories {  
+    mavenCentral()    
+}
+
+dependencies {
+    testImplementation(testFixtures(project(":coretest")))
+    testImplementation 'org.testng:testng:7.11.0'
+    testRuntimeOnly 'org.slf4j:slf4j-simple:2.0.13'
+}
+
+test {
+    useTestNG()
+}
+
+application {
+    mainClass = "edu.siegelc.assign_midterm.43"
+    mainModule = "assign_midterm"
+    include 'assign_midterm'
+
+}
+
+tasks.named('run', JavaExec) {
+    standardInput = System.in
+}

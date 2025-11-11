@@ -1,0 +1,18 @@
++------------------------------------+
+|            GameBoard               |
++------------------------------------+
+| - board : char[][]                 |
+| - fillChar : char                  |
+| - rowCnt : int                     |
+| - colCnt : int                     |
++------------------------------------+
+| + GameBoard(rowCnt:int, colCnt:int, fillChar:char) |
+| + clear() : void                   |
+| + getRowCnt() : int                |
+| + getColCnt() : int                |
+| + isValidPosition(row:int, col:int) : boolean |
+| + getPos(row:int, col:int) : char  |
+| + setPos(row:int, col:int, c:char) : boolean |
+| + toString() : String              |
+| + getBoardString() : String        |
++------------------------------------+
