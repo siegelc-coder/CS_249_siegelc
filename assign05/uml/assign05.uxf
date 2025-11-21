@@ -1,4 +1,6 @@
-<diagram program="umletino" version="15.1"><zoom_level>15</zoom_level><help_text>Space for diagram notesResponsibilities
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<diagram program="umlet" version="15.1">
+  <help_text>Space for diagram notesResponsibilities
 -- Resp1
 *-- Resp2*Giant(String)  
 getName() : String 
@@ -8,35 +10,135 @@ Giant(String)
 getName() : String 
 setName(String) : void 
 toString() : String 
-</help_text><element><id>UMLClass</id><coordinates><x>535</x><y>87</y><w>315</w><h>165</h></coordinates><panel_attributes>Giant
+</help_text>
+  <zoom_level>9</zoom_level>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>225</x>
+      <y>63</y>
+      <w>189</w>
+      <h>108</h>
+    </coordinates>
+    <panel_attributes>Giant
 --
-name
+-name:String
 --
-Giant(String)  
-getName() : String 
-setName(String) : void 
-toString() : String 
-</panel_attributes><additional_attributes></additional_attributes></element><element><id>UMLClass</id><coordinates><x>730</x><y>447</y><w>315</w><h>165</h></coordinates><panel_attributes>Tree
++Giant(name:String)  
++getName() : String 
++setName(name:String) : void 
++toString() : String 
+</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>342</x>
+      <y>279</y>
+      <w>189</w>
+      <h>99</h>
+    </coordinates>
+    <panel_attributes>Tree
 --
-Tree(String) 
-toString()   
-speak() 
++Tree(name:String) 
++toString():String   
++speak():String
 
-</panel_attributes><additional_attributes></additional_attributes></element><element><id>UMLClass</id><coordinates><x>715</x><y>732</y><w>315</w><h>165</h></coordinates><panel_attributes>Huorn
+</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>333</x>
+      <y>450</y>
+      <w>189</w>
+      <h>99</h>
+    </coordinates>
+    <panel_attributes>Huorn
 --
-Huorn(String) 
-toString()   
-speak() 
-</panel_attributes><additional_attributes></additional_attributes></element><element><id>UMLClass</id><coordinates><x>310</x><y>447</y><w>315</w><h>165</h></coordinates><panel_attributes>Troll
++Huorn(name:String) 
++toString():String 
++speak():String
+</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>90</x>
+      <y>279</y>
+      <w>189</w>
+      <h>99</h>
+    </coordinates>
+    <panel_attributes>Troll
 --
-Troll(String)
-toString() 
-cook()
++Troll(name:String)
++toString():String
++cook():String
 
-</panel_attributes><additional_attributes></additional_attributes></element><element><id>Relation</id><coordinates><x>460</x><y>342</y><w>150</w><h>135</h></coordinates><panel_attributes>lt=&lt;&lt;-</panel_attributes><additional_attributes>10;70;80;10</additional_attributes></element><element><id>Relation</id><coordinates><x>760</x><y>342</y><w>165</w><h>135</h></coordinates><panel_attributes>lt=&lt;&lt;-</panel_attributes><additional_attributes>90;70;10;10</additional_attributes></element><element><id>UMLClass</id><coordinates><x>310</x><y>732</y><w>315</w><h>165</h></coordinates><panel_attributes>Ent
+</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>90</x>
+      <y>450</y>
+      <w>189</w>
+      <h>99</h>
+    </coordinates>
+    <panel_attributes>Ent
 --
-Ent(String) 
-toString()   
-speak() 
-</panel_attributes><additional_attributes></additional_attributes></element><element><id>Relation</id><coordinates><x>445</x><y>597</y><w>45</w><h>165</h></coordinates><panel_attributes>lt=&lt;&lt;-</panel_attributes><additional_attributes>10;10;10;90</additional_attributes></element><element><id>Relation</id><coordinates><x>865</x><y>597</y><w>45</w><h>165</h></coordinates><panel_attributes>lt=&lt;&lt;-</panel_attributes><additional_attributes>10;10;10;90</additional_attributes></element><element><id>Relation</id><coordinates><x>565</x><y>327</y><w>240</w><h>60</h></coordinates><panel_attributes>lt=-
-</panel_attributes><additional_attributes>10;20;140;20</additional_attributes></element><element><id>Relation</id><coordinates><x>670</x><y>237</y><w>45</w><h>150</h></coordinates><panel_attributes></panel_attributes><additional_attributes>10;10;10;80</additional_attributes></element></diagram>
++Ent(name:String) 
++toString():String
++speak():String
+</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>171</x>
+      <y>369</y>
+      <w>234</w>
+      <h>99</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;&lt;-</panel_attributes>
+    <additional_attributes>240.0;10.0;10.0;90.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>423</x>
+      <y>369</y>
+      <w>27</w>
+      <h>99</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;&lt;-</panel_attributes>
+    <additional_attributes>10.0;10.0;10.0;90.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>342</x>
+      <y>162</y>
+      <w>108</w>
+      <h>135</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;&lt;-</panel_attributes>
+    <additional_attributes>10.0;10.0;100.0;130.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>171</x>
+      <y>162</y>
+      <w>144</w>
+      <h>135</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;&lt;-</panel_attributes>
+    <additional_attributes>140.0;10.0;10.0;130.0</additional_attributes>
+  </element>
+</diagram>
