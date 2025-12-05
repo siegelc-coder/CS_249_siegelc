@@ -1,6 +1,5 @@
-package edu.realemj.assign06;
-import edu.realemj.assign04.GameBoard;
-//NOTE: CHANGE realemj to YOUR SITNETID!!!
+package edu.siegelc.assign06;
+import edu.siegelc.assign04.GameBoard;
 import org.testng.Assert;
 import org.testng.annotations.Test;
 
