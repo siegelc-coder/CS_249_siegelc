@@ -21,11 +21,11 @@ public class GameState implements Loadable {
         baseMap.clear();  // Reset the board
 
         int numLines;
-        try {
+        //try {
             numLines = input.nextInt();
-        } catch (Exception e) {
-            throw new GameFileException("Error reading number of lines", e);
-        }
+        //} catch (Exception e) {
+        //    throw new GameFileException("Error reading number of lines", e);
+        //}
 
         for (int i = 0; i < numLines; i++) {
             String typeName = input.next();
